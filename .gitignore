@@ -1,0 +1,26 @@
+# Keil uVision
+build/
+*.uvguix.*
+*.uvguix
+*.uvoptx
+*.lst
+*.dep
+*.crf
+*.o
+*.d
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.iex
+JLinkLog.txt
+JLinkSettings.ini
+*.scvd
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini

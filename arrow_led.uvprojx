@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="project_projx.xsd">
+  <SchemaVersion>2.1</SchemaVersion>
+  <Header>### uVision Project, (C) Keil Software</Header>
+
+  <Targets>
+    <Target>
+      <TargetName>arrow_led</TargetName>
+      <ToolsetNumber>0x4</ToolsetNumber>
+      <ToolsetName>ARM-ADS</ToolsetName>
+
+      <!-- ARM Compiler 6 -->
+      <pCCUsed>6210000::V6.21::ARMCLANG</pCCUsed>
+      <pAsmUsed>6210000::V6.21::ARMCLANG</pAsmUsed>
+      <pLdUsed>6210000::V6.21::ARMCLANG</pLdUsed>
+
+      <TargetOption>
+        <TargetCommonOption>
+          <Device>STM32F103C8</Device>
+          <Vendor>STMicroelectronics</Vendor>
+          <Cpu>IRAM(0x20000000,0x5000) IROM(0x08000000,0x10000) CPUTYPE("Cortex-M3") CLOCK(72000000) ELITTLE</Cpu>
+          <FlashUtilSpec></FlashUtilSpec>
+          <StartupFile></StartupFile>
+          <FlashDriverDll>UL2CM3(-S0 -C0 -P0 -FD20000000 -FC1000 -FN2 -FF0STM32F10x_64 -FS08000000 -FL010000 -FP0($$Device:STM32F103C8$Flash\STM32F10x_64.FLM))</FlashDriverDll>
+          <DeviceId>4157</DeviceId>
+          <RegisterFile>$$Device:STM32F103C8$Drivers\CMSIS\Device\ST\STM32F1xx\Include\stm32f1xx.h</RegisterFile>
+          <MemoryEnv></MemoryEnv>
+          <Cmp></Cmp>
+          <Asm></Asm>
+          <Linker></Linker>
+          <OHString></OHString>
+          <InfinionOptionDll></InfinionOptionDll>
+          <SLE66CMisc></SLE66CMisc>
+          <SLE66AMisc></SLE66AMisc>
+          <SLE66LinkerMisc></SLE66LinkerMisc>
+          <SFDFile>$$Device:STM32F103C8$SVD\STM32F103xx.svd</SFDFile>
+          <bCustSvd>0</bCustSvd>
+          <UseEnv>0</UseEnv>
+          <BinPath></BinPath>
+          <IncludePath></IncludePath>
+          <LibPath></LibPath>
+          <RegisterFilePath>ST\STM32F1xx\</RegisterFilePath>
+          <DBRegisterFilePath>ST\STM32F1xx\</DBRegisterFilePath>
+          <TargetStatus>
+            <Error>0</Error>
+            <ExitCodeStop>0</ExitCodeStop>
+            <ButtonStop>0</ButtonStop>
+            <NotGenerated>0</NotGenerated>
+            <InvalidFlash>1</InvalidFlash>
+          </TargetStatus>
+          <OutputDirectory>.\build\</OutputDirectory>
+          <OutputName>arrow_led</OutputName>
+          <CreateExecutable>1</CreateExecutable>
+          <CreateLib>0</CreateLib>
+          <CreateHexFile>1</CreateHexFile>
+          <DebugInformation>1</DebugInformation>
+          <BrowseInformation>1</BrowseInformation>
+          <ListingPath>.\build\</ListingPath>
+          <HexFormatSelection>1</HexFormatSelection>
+          <Merge32K>0</Merge32K>
+          <CreateBatchFile>0</CreateBatchFile>
+          <BeforeCompile>
+            <RunUserProg1>0</RunUserProg1>
+            <RunUserProg2>0</RunUserProg2>
+            <UserProg1Name></UserProg1Name>
+            <UserProg2Name></UserProg2Name>
+            <UserProg1Dos16Mode>0</UserProg1Dos16Mode>
+            <UserProg2Dos16Mode>0</UserProg2Dos16Mode>
+          </BeforeCompile>
+          <BeforeMake>
+            <RunUserProg1>0</RunUserProg1>
+            <RunUserProg2>0</RunUserProg2>
+            <UserProg1Name></UserProg1Name>
+            <UserProg2Name></UserProg2Name>
+            <UserProg1Dos16Mode>0</UserProg1Dos16Mode>
+            <UserProg2Dos16Mode>0</UserProg2Dos16Mode>
+          </BeforeMake>
+          <AfterMake>
+            <RunUserProg1>0</RunUserProg1>
+            <RunUserProg2>0</RunUserProg2>
+            <UserProg1Name></UserProg1Name>
+            <UserProg2Name></UserProg2Name>
+            <UserProg1Dos16Mode>0</UserProg1Dos16Mode>
+            <UserProg2Dos16Mode>0</UserProg2Dos16Mode>
+          </AfterMake>
+          <SelectedForBatchBuild>0</SelectedForBatchBuild>
+          <SVCSIdString></SVCSIdString>
+        </TargetCommonOption>
+
+        <!-- ====== C/C++ 编译器选项 ====== -->
+        <CommonProperty>
+          <UseCPPCompiler>0</UseCPPCompiler>
+          <RVCTCodeConst>0</RVCTCodeConst>
+          <RVCTZI>0</RVCTZI>
+          <RVCTOtherData>0</RVCTOtherData>
+          <ModuleSelection>0</ModuleSelection>
+          <IncludeInBuild>1</IncludeInBuild>
+          <AlwaysBuild>0</AlwaysBuild>
+          <GenerateAssemblerFile>0</GenerateAssemblerFile>
+          <AssembleAssemblyFile>0</AssembleAssemblyFile>
+          <PublicsOnly>0</PublicsOnly>
+          <StopOnExitCode>1</StopOnExitCode>
+          <CustomArgument></CustomArgument>
+          <IncludeLibraryModules></IncludeLibraryModules>
+          <ComprImg>1</ComprImg>
+        </CommonProperty>
+
+        <Cads>
+          <interw>1</interw>
+          <Optim>2</Optim>
+          <oTime>0</oTime>
+          <SplitLS>0</SplitLS>
+          <OneElfS>0</OneElfS>
+          <Strict>1</Strict>
+          <EnumInt>0</EnumInt>
+          <PlainCh>0</PlainCh>
+          <Ropi>0</Ropi>
+          <Rwpi>0</Rwpi>
+          <wLevel>2</wLevel>
+          <uThumb>1</uThumb>
+          <uSurpInc>0</uSurpInc>
+          <uC99>0</uC99>
+          <uGnu>0</uGnu>
+          <useXO>0</useXO>
+          <v6Lang>3</v6Lang>               <!-- c11 -->
+          <v6LangP>3</v6LangP>
+          <v6All>1</v6All>                  <!-- -Wall -->
+          <v6Inc>Core/Inc</v6Inc>            <!-- include path -->
+          <v6Def>STM32F10X_MD</v6Def>       <!-- preprocessor define -->
+          <v60Arm>1</v60Arm>
+          <VariousControls>
+            <MiscControls>-fdata-sections -ffunction-sections</MiscControls>
+          </VariousControls>
+        </Cads>
+
+        <!-- ====== 汇编器选项 (ARM syntax for startup file) ====== -->
+        <Aads>
+          <interw>1</interw>
+          <Ropi>0</Ropi>
+          <Rwpi>0</Rwpi>
+          <thumb>0</thumb>
+          <SplitLS>0</SplitLS>
+          <SwStkChk>0</SwStkChk>
+          <NoWarn>0</NoWarn>
+          <uSurpInc>0</uSurpInc>
+          <useXO>0</useXO>
+          <v6Lang>0</v6Lang>
+          <v6LangP>0</v6LangP>
+          <v6All>0</v6All>
+          <v6Inc></v6Inc>
+          <v6Def></v6Def>
+          <v60Arm>1</v60Arm>
+          <VariousControls>
+            <MiscControls></MiscControls>
+          </VariousControls>
+        </Aads>
+
+        <!-- ====== 链接器选项 ====== -->
+        <LDads>
+          <umfTarg>1</umfTarg>
+          <Ropi>0</Ropi>
+          <Rwpi>0</Rwpi>
+          <noStLib>0</noStLib>
+          <RepFail>0</RepFail>
+          <useFile>0</useFile>
+          <TextAddressRange>0x08000000</TextAddressRange>
+          <DataAddressRange>0x20000000</DataAddressRange>
+          <pXoBase></pXoBase>
+          <ScatterFile></ScatterFile>
+          <IncludeLibs></IncludeLibs>
+          <IncludeLibsPath></IncludeLibsPath>
+          <v6Warn>0</v6Warn>
+          <v6Info>0</v6Info>
+          <Misc>--gc-sections</Misc>
+          <DisabledWarnings></DisabledWarnings>
+        </LDads>
+
+        <!-- ====== 调试选项 ====== -->
+        <DebugOpt>
+          <uSim>0</uSim>
+          <uTrg>1</uTrg>
+          <sLDll>UL2CM3.dll</sLDll>           <!-- 模拟器驱动 -->
+          <tLDll>STLink\ST-LINKIII-KEIL_SWO.dll</tLDll>  <!-- ST-Link 调试 -->
+          <pLdll></pLdll>
+          <DebuggerName>ST-Link Debugger</DebuggerName>
+          <RunDebugAfterBuild>0</RunDebugAfterBuild>
+          <TargetSelection>15</TargetSelection>  <!-- ST-Link index -->
+          <SimDlls>
+            <CpuDll></CpuDll>
+          </SimDlls>
+          <TargetDlls>
+            <CpuDll>SARMCM3.DLL</CpuDll>         <!-- Cortex-M3 驱动 -->
+          </TargetDlls>
+        </DebugOpt>
+      </TargetOption>
+
+      <!-- ====== 文件分组 ====== -->
+      <Groups>
+        <Group>
+          <GroupName>Application</GroupName>
+          <Files>
+            <File>
+              <FileName>main.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>Core\Src\main.c</FilePath>
+            </File>
+            <File>
+              <FileName>arrow_led.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>Core\Src\arrow_led.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Device</GroupName>
+          <Files>
+            <File>
+              <FileName>startup_stm32f10x_md.s</FileName>
+              <FileType>2</FileType>
+              <FilePath>Core\Src\startup_stm32f10x_md.s</FilePath>
+            </File>
+            <File>
+              <FileName>system_stm32f10x.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>Core\Src\system_stm32f10x.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+      </Groups>
+    </Target>
+  </Targets>
+</Project>
